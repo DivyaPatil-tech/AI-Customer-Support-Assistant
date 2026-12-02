@@ -1,0 +1,8 @@
+{
+    "assistant_message": "Hello Peter, I am sorry to hear that your mobile device is not charging. Here are a few quick steps you can try to resolve the issue:\n\n1. Check the charging cable and adapter for any visible damage.\n2. Try using a different power outlet or USB port.\n3. Gently inspect and clean any dust or debris from the mobile's charging port.\n4. Restart your mobile device and try charging again.\n\nIf the problem continues after trying these steps, please let us know so we can guide you on the next steps for further support.",
+    "customer_name": "Peter",
+    "product_name": "Mobile",
+    "customer_query": "Mobile is not charging",
+    "issue_category": "Technical Issue",
+    "query_summary": "Customer reported that their mobile device is unable to charge."
+}
