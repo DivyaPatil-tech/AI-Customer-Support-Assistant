@@ -100,6 +100,10 @@ AI_Customer_support_assistant.ipynb
 
 and run the notebook cells.
 
+## 📸 Project Demo
+
+![AI Customer Support Assistant Demo](project_demo.png)
+
 🎯 Learning Outcomes
 
 This project demonstrates practical implementation of:
