@@ -102,7 +102,7 @@ and run the notebook cells.
 
 ## 📸 Project Demo
 
-![AI-Customer-Support-Assistant](./project_demo.png)
+![AI Customer Support Assistant Demo](./project_demo.png)
 
 🎯 Learning Outcomes
 
