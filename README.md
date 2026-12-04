@@ -1,10 +1,10 @@
-**AI Customer Support Assistant 🤖**
+## AI Customer Support Assistant 🤖
 
 An AI-powered customer support assistant built using Google Gemini API and Prompt Engineering.
 
 The system accepts customer and product details along with a customer query, analyzes the query, identifies the issue category, and generates a professional customer-support response in structured JSON format.
 
-**🚀 Features**
+## 🚀 Features
 
 - AI-powered customer support using Gemini
 - Prompt engineering for customer query handling
@@ -16,7 +16,7 @@ The system accepts customer and product details along with a customer query, ana
 - API key protected using environment variables
 - JSON response saved as a file
 
-**🧠 Issue Categories**
+## 🧠 Issue Categories
 
 The assistant can classify customer queries into categories such as:
 
@@ -30,7 +30,7 @@ The assistant can classify customer queries into categories such as:
 - General Query
 - Other
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - Google Gemini API
@@ -40,7 +40,7 @@ The assistant can classify customer queries into categories such as:
 - Jupyter Notebook
 - python-dotenv
 
-**📂 Project Structure**
+## 📂 Project Structure
 ```text
 AI-Customer-Support-Assistant/
 │
@@ -50,7 +50,7 @@ AI-Customer-Support-Assistant/
 ├── .gitignore
 └── sample_output.json
 ```
-**⚙️ How It Works**
+## ⚙️ How It Works
 
 1. Enter the customer name.
 2. Enter the product name.
@@ -78,13 +78,13 @@ Mobile is not charging
     "query_summary": "Mobile device fails to charge."
 }
 
-**🔐 API Key Security**
+## 🔐 API Key Security
 
 The Gemini API key is stored using an environment variable and is not hard-coded in the source code.
 
 The ".env" file is excluded from GitHub using ".gitignore".
 
-**▶️ Installation**
+## ▶️ Installation
 
 Install the required packages:
 
@@ -108,7 +108,7 @@ and run the notebook cells.
 
 ![AI Customer Support Assistant Workflow](./project_workflow.png)
 
-**🎯 Learning Outcomes**
+## 🎯 Learning Outcomes
 
 This project demonstrates practical implementation of:
 
@@ -120,7 +120,7 @@ This project demonstrates practical implementation of:
 - Environment variable management
 - AI-based customer query classification
 
-**🔮 Future Improvements**
+## 🔮 Future Improvements
 
 - Add a Streamlit web interface
 - Add conversation history
@@ -129,7 +129,6 @@ This project demonstrates practical implementation of:
 - Add sentiment analysis
 - Deploy the application as a web service
 
-**👩‍💻 Author**
+## 👩‍💻 Author
 
 Divya Sagar Patil
-.
