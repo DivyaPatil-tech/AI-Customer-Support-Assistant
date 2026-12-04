@@ -49,7 +49,7 @@ AI-Customer-Support-Assistant/
 ├── requirements.txt
 ├── .gitignore
 └── sample_output.json
-
+```
 ⚙️ How It Works
 
 1. Enter the customer name.
