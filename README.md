@@ -1,4 +1,4 @@
-AI Customer Support Assistant 🤖
+**AI Customer Support Assistant 🤖**
 
 An AI-powered customer support assistant built using Google Gemini API and Prompt Engineering.
 
@@ -103,6 +103,10 @@ and run the notebook cells.
 ## 📸 Project Demo
 
 ![AI Customer Support Assistant Demo](./project_demo.png)
+
+## 🔄 Project Workflow
+
+![AI Customer Support Assistant Workflow](./project_workflow.png)
 
 🎯 Learning Outcomes
 
